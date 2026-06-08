@@ -1,5 +1,5 @@
 # 💫 Hi 👋, I'm Abhijeet Arsewar
-**A passionate Software Engineer || AI Engineer**
+**A passionate Software Engineer || AI Engineer || UI UX Designer**
 
 Email Me 👉 ✉️ **abhijeetarsewar@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
