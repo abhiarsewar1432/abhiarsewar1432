@@ -3,7 +3,7 @@
 
 Email Me 👉 ✉️ **abhijeetarsewar@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
-- 🔭 **I’m currently working on:** Cafe Website
+- 🔭 **I’m currently working on:** Personal portfolio website to showcase my projects and skills
 - 🌱 **I’m currently learning:** Python Advanced
 - 👯 **I’m looking to collaborate on:** Enter your project name and info
 - 🤔 **I’m looking for help with:** Your project here
